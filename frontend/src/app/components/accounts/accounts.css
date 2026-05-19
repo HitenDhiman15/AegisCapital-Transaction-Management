@@ -1,0 +1,29 @@
+.account-container {
+  text-align: center;
+  margin-top: 80px;
+  font-family: Arial, sans-serif;
+}
+
+.account-card {
+  width: 400px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #1e3a8a;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #111827;
+}
+
+p {
+  font-size: 18px;
+  color: #374151;
+  margin: 10px 0;
+}

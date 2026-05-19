@@ -34,6 +34,7 @@ import java.util.List;
  */
 @Slf4j
 @RestController
+@CrossOrigin(origins = "http://localhost:4200")
 @RequestMapping("/api/v1/accounts")
 @RequiredArgsConstructor
 public class TransactionController {

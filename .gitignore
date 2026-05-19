@@ -3,3 +3,5 @@ target/
 .vscode/
 *.class
 *.log
+backend/target/
+frontend/node_modules/
